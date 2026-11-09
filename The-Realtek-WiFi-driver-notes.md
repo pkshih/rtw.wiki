@@ -1,7 +1,7 @@
 
 # rtw89 FAQ
 
-1. failed to resume 
+##  failed to resume 
 
 might because of d3cold, disable it by
 > echo 0 > /sys/bus/pci/devices/<device_address>/d3cold_allowed

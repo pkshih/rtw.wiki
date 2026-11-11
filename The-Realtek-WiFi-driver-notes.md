@@ -18,11 +18,9 @@ Might because of power saving
 
 more option to bisect the causes
 
-> /etc/modprobe.d/rtw89.conf
-
-> options rtw89_pci disable_clkreq=y disable_aspm_l1=y disable_aspm_l1ss=y
-
-> options rtw89_core disable_ps_mode=y
+> /etc/modprobe.d/rtw89.conf  
+> options rtw89_pci disable_clkreq=y disable_aspm_l1=y disable_aspm_l1ss=y  
+> options rtw89_core disable_ps_mode=y  
 
 ## 3. frequent SER log (L1 debug)
 

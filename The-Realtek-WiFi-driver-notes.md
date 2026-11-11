@@ -24,5 +24,16 @@ more option to bisect the causes
 
 > options rtw89_core disable_ps_mode=y
 
+## 3. frequent SER log (L1 debug)
+
+The log look like `SER catches error: 0x1000`, where 0x1000 means L1. (0x2000 means L2)
+
+Normally L1 is harmless, which firmware does notify driver that it does a recovery.
+
+However, if the recovery is too frequent (like 3 times per minutes), it is abnormal.  
+Or connection become not usable after recovery. We need to apply attached debug patch of [1]  
+to collect info.
+
+[1] https://lore.kernel.org/linux-wireless/703ebc52e1d544e590874df041b4d979@realtek.com/
 
 

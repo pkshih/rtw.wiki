@@ -34,4 +34,13 @@ to collect info.
 
 [1] https://lore.kernel.org/linux-wireless/703ebc52e1d544e590874df041b4d979@realtek.com/
 
+# monitor mode
 
+Use below command to switch monitor mode
+
+> sudo iw wlan0 set type monitor  
+> sudo iw wlan0 set monitor fcsfail  # if you want CRC error packets  
+> sudo ifconfig wlan0 up  
+> sudo iw dev wlan0 set channel 1 HT20  # for example.
+
+Then, you can open a GUI wireshark or tcpdump to capture packets.

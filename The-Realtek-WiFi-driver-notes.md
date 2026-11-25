@@ -16,6 +16,8 @@ Might because of power saving
 
 > iw wlan0 power_save off
 
+
+
 more option to bisect the causes
 
 > /etc/modprobe.d/rtw89.conf  
@@ -44,3 +46,13 @@ Use below command to switch monitor mode
 > sudo iw dev wlan0 set channel 1 HT20  # for example.
 
 Then, you can open a GUI wireshark or tcpdump to capture packets.
+
+# BT-coexistence problem
+
+Most chips supported by rtw89 are WiFi/BT combo cards.  
+You might encounter BT choppy music, WiFi disconnected, or something else    
+only if WiFi/BT turn on at the same time.   
+Please use below file to capture log, and report the time and symptom  
+you encountered. 
+
+> [dump_btc.sh](https://github.com/user-attachments/files/35390455/dump_btc.sh) 

@@ -36,6 +36,16 @@ to collect info.
 
 [1] https://lore.kernel.org/linux-wireless/703ebc52e1d544e590874df041b4d979@realtek.com/
 
+## 4. BT-coexistence problem
+
+Most chips supported by rtw89 are WiFi/BT combo cards.  
+You might encounter BT choppy music, WiFi disconnected, or something else    
+only if WiFi/BT turn on at the same time.   
+Please use below file to capture log, and report the time and symptom  
+you encountered. 
+
+> [dump_btc.sh](https://github.com/user-attachments/files/35390455/dump_btc.sh) 
+
 # monitor mode
 
 Use below command to switch monitor mode
@@ -47,12 +57,3 @@ Use below command to switch monitor mode
 
 Then, you can open a GUI wireshark or tcpdump to capture packets.
 
-# BT-coexistence problem
-
-Most chips supported by rtw89 are WiFi/BT combo cards.  
-You might encounter BT choppy music, WiFi disconnected, or something else    
-only if WiFi/BT turn on at the same time.   
-Please use below file to capture log, and report the time and symptom  
-you encountered. 
-
-> [dump_btc.sh](https://github.com/user-attachments/files/35390455/dump_btc.sh) 

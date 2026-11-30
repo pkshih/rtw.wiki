@@ -34,6 +34,10 @@ However, if the recovery is too frequent (like 3 times per minutes), it is abnor
 Or connection become not usable after recovery. We need to apply attached debug patch of [1]  
 to collect info.
 
+Questions to be shared by reporters 
+1. how frequent it happens?
+2. connection become unusable?
+
 [1] https://lore.kernel.org/linux-wireless/703ebc52e1d544e590874df041b4d979@realtek.com/
 
 ## 4. BT-coexistence problem

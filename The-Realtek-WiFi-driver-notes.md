@@ -48,7 +48,8 @@ only if WiFi/BT turn on at the same time.
 Please use below file to capture log, and report the time and symptom  
 you encountered. 
 
-> [dump_btc.sh](https://github.com/user-attachments/files/35390455/dump_btc.sh) 
+> [dump_btc.sh](https://github.com/user-attachments/files/35390455/dump_btc.sh)   
+> [dump_btc-rtw88.sh](https://github.com/user-attachments/files/36200220/dump_btc-rtw88.sh)   
 
 # monitor mode
 

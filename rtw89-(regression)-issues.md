@@ -1,3 +1,9 @@
+* 2026-12-14 [fixed]: RTL8852CU configure wrong settings because of wrong masks of IO offload [1]   
+  The data (value) range of IO offload command is belong to mask (not to whole register)   
+   
+  [1] https://lore.kernel.org/all/20261212205245.2691988-1-Sviatoslavsvii@gmail.com/   
+  [2] https://lore.kernel.org/linux-wireless/20261214012227.41953-1-sviatoslavsvii@gmail.com/   
+
 * 2026-12-11 [fixed]: RTL8852C SER and restart_hw frequently [1]  
   The firmware v0.27.138.1 is cause. Update v0.27.138.3 to fix it.
 

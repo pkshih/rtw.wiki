@@ -1,3 +1,18 @@
+* 2026-12-18 [ongoing]: mac80211 drops RX frames because of rx_status->freq is   
+  center channel instead of primary.   
+
+  * The validation is introduced by [1].   
+  * Catalin found RTL8922AE problem [2-1] after firmware LPS.  
+    * fixed by [2-2]    
+  * Fredrik found RTL8852AE probmem [3-1] with connected scanning.   
+    * A draft fix [3-2].   
+  
+  [1] https://lore.kernel.org/linux-wireless/20260915151925.de2fc9a47273.Ie12ec077142c6a7fdbb58cdfc5660497cc75150e@changeid/   
+  [2-1] https://lore.kernel.org/linux-wireless/20261203-wifi-breakage-7-4-rc1-v1-1-c11ca35ceb89@gmail.com/  
+  [2-2] https://lore.kernel.org/linux-wireless/20261207071006.45778-1-pkshih@realtek.com/   
+  [3-1] https://lore.kernel.org/linux-wireless/ffebe6f4-e8a2-4e5d-918a-d7e27ccddb68@gmail.com/   
+  [3-2] https://lore.kernel.org/linux-wireless/93d611aa170a47039f873152b5833f42@realtek.com/
+
 * 2026-12-14 [fixed]: RTL8852CU configure wrong settings because of wrong masks of IO offload [1]   
   The data (value) range of IO offload command is belong to mask (not to whole register)   
    

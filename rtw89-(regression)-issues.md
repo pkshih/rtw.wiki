@@ -1,7 +1,7 @@
 * 2026-12-18 [ongoing]: mac80211 drops RX frames because of rx_status->freq is   
   center channel instead of primary.   
 
-  * The validation is introduced by [1].   
+  * The validation is introduced by [1] (kernel 7.4).   
   * Catalin found RTL8922AE problem [2-1] after firmware LPS.  
     * fixed by [2-2]    
   * Fredrik found RTL8852AE probmem [3-1] with connected scanning.   

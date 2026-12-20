@@ -10,7 +10,7 @@ for rtw88 and before.
 
 [1] https://lore.kernel.org/linux-wireless/d21bc7a0fac8413b9cc443288924ec7b@realtek.com/   
 
-### Security ID allocation
+### Security CAM allocation
 
 ```
    STA-1 <-> AP-10

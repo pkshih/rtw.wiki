@@ -3,7 +3,12 @@
   [1] https://lore.kernel.org/linux-wireless/646e44b1181a4733bbeae96281e65e78@realtek.com/T/#m564d76098eec1d89de0100e61ca7be6ff881f4fa   
 
 * 2026-12-17 [ongoing]: STA + P2P working on the same MAC address  
-  Introduce P2P_DEVICE support since 7.2.    
+  Introduce P2P_DEVICE support since 7.2, happening in the window between   
+  sta randomize scan and connection  
+  1. sta randomize MAC scan via Network manager    
+     (actually it doesn't use NL80211_SCAN_FLAG_RANDOM_ADDR, but set MAC address to vif->addr)
+  2. P2P device establish   
+  3. sta get connected   (use the same MAC address as 2.)
 
   [1] https://lore.kernel.org/linux-wireless/7fc4ca28d3244d2aa399262565f4b674@realtek.com/T/#m34a490532ce254a7fcc1d4dc9c37f6de02710783   
 

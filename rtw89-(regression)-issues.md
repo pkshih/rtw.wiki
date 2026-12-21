@@ -1,3 +1,12 @@
+* 2026-12-20 [ongoing]: 8852b: fw 0.29.29.19 breaks 5 GHz, 0.29.29.18 works   
+
+  [1] https://lore.kernel.org/linux-wireless/646e44b1181a4733bbeae96281e65e78@realtek.com/T/#m564d76098eec1d89de0100e61ca7be6ff881f4fa   
+
+* 2026-12-17 [ongoing]: STA + P2P working on the same MAC address  
+  Introduce P2P_DEVICE support since 7.2.    
+
+  [1] https://lore.kernel.org/linux-wireless/7fc4ca28d3244d2aa399262565f4b674@realtek.com/T/#m34a490532ce254a7fcc1d4dc9c37f6de02710783   
+
 * 2026-12-18 [ongoing]: mac80211 drops RX frames because of rx_status->freq is   
   center channel instead of primary.   
 

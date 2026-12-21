@@ -11,7 +11,7 @@
   [2-1] https://lore.kernel.org/linux-wireless/20261203-wifi-breakage-7-4-rc1-v1-1-c11ca35ceb89@gmail.com/  
   [2-2] https://lore.kernel.org/linux-wireless/20261207071006.45778-1-pkshih@realtek.com/   
   [3-1] https://lore.kernel.org/linux-wireless/ffebe6f4-e8a2-4e5d-918a-d7e27ccddb68@gmail.com/   
-  [3-2] https://lore.kernel.org/linux-wireless/93d611aa170a47039f873152b5833f42@realtek.com/
+  [3-2] https://lore.kernel.org/linux-wireless/93d611aa170a47039f873152b5833f42@realtek.com/   
   [3-3] https://lore.kernel.org/linux-wireless/20261221070818.21824-1-pkshih@realtek.com/T/#u   
 
 

@@ -1,6 +1,8 @@
 * 2026-12-20 [ongoing]: 8852b: fw 0.29.29.19 breaks 5 GHz, 0.29.29.18 works   
+  The 0.29.29.19 with radio 0x40 isn't compatible with current driver.    
 
   [1] https://lore.kernel.org/linux-wireless/646e44b1181a4733bbeae96281e65e78@realtek.com/T/#m564d76098eec1d89de0100e61ca7be6ff881f4fa   
+  [2] RFT: https://lore.kernel.org/linux-wireless/20261223020326.20692-1-pkshih@realtek.com/T/#u
 
 * 2026-12-17 [ongoing]: STA + P2P working on the same MAC address  
   Introduce P2P_DEVICE support since 7.2, happening in the window between   
